@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState, useEffect } from "react";
 import { getTimeAgo } from "./utils/time";
+import { DEFAULT_AVATAR } from "./utils/constants";
 import { type Post } from "./mocks/posts";
 
 import { supabase } from "./utils/client";
@@ -51,10 +52,7 @@ function PostCard({
       <div className="flex items-center gap-3 p-4">
         <div className="relative w-10 h-10 rounded-full overflow-hidden ring-2 ring-primary">
           <Image
-            src={
-              post.user?.avatar ||
-              "https://xynshcnkxdliapebmyaz.supabase.co/storage/v1/object/public/images/posts/unnamed-14.jpg"
-            }
+            src={post.user?.avatar || DEFAULT_AVATAR}
             alt={post.user?.username || "default_user"}
             fill
             className="object-cover"
