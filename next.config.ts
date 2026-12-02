@@ -15,6 +15,14 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "xynshcnkxdliapebmyaz.supabase.co",
       },
+      {
+        protocol: "https",
+        hostname: "puhykwscviupiywmuqjh.supabase.co",
+      },
+      {
+        protocol: "https",
+        hostname: "example.com",
+      },
     ],
   },
 };
